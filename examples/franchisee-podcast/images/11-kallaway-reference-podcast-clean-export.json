@@ -1,0 +1,34 @@
+{
+  "source": "11-kallaway-reference-podcast-clean.png",
+  "source_dimensions": [
+    1671,
+    941
+  ],
+  "resized": true,
+  "creative_changes": false,
+  "jpeg_quality": 95,
+  "upscaled": false,
+  "files": [
+    {
+      "filename": "11-kallaway-reference-podcast-clean-upload.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 339430,
+      "sha256": "d5d2a054252d1817020334255efe3b3bbbc8ffd8f80995a4b86659dbad07b91d"
+    },
+    {
+      "filename": "11-kallaway-reference-podcast-clean-preview-320.jpg",
+      "width": 320,
+      "height": 180,
+      "bytes": 23968,
+      "sha256": "b880d66304270e479ffe33c2c30873572d36c839fc508adf5ac422350852ace2"
+    },
+    {
+      "filename": "11-kallaway-reference-podcast-clean-preview-160.jpg",
+      "width": 160,
+      "height": 90,
+      "bytes": 8077,
+      "sha256": "8bad89ef439eee3130a750f4c5cdcc7fd201c046ba45c9d70c90eaa4ac7e1a58"
+    }
+  ]
+}

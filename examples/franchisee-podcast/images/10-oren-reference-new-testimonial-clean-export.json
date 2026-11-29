@@ -1,0 +1,34 @@
+{
+  "source": "10-oren-reference-new-testimonial-clean.png",
+  "source_dimensions": [
+    1672,
+    941
+  ],
+  "resized": true,
+  "creative_changes": false,
+  "jpeg_quality": 95,
+  "upscaled": false,
+  "files": [
+    {
+      "filename": "10-oren-reference-new-testimonial-clean-upload.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 335184,
+      "sha256": "6a24e0800eca6e4ff7b4ff4ba33359510114346a06fce81c3c8bc73931f02ba6"
+    },
+    {
+      "filename": "10-oren-reference-new-testimonial-clean-preview-320.jpg",
+      "width": 320,
+      "height": 180,
+      "bytes": 23218,
+      "sha256": "3af33f8cee087d3821db02952df4b6e71533cb9cf764f6828ee81e57ab0c9f91"
+    },
+    {
+      "filename": "10-oren-reference-new-testimonial-clean-preview-160.jpg",
+      "width": 160,
+      "height": 90,
+      "bytes": 7981,
+      "sha256": "edecf4e54901fe8e0d26d9c15859f17cd8d069014e1097c364287612a8700e23"
+    }
+  ]
+}

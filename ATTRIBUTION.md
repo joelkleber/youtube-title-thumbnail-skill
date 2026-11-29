@@ -19,3 +19,5 @@ https://x.com/Richard_YTS/status/2122321468189295081
 The document's statements about research, proven formats and why formats work are the author's claims and have not been independently verified. Numbered boards are matched to the document by visible format numbering.
 
 The MIT license applies to this project's original instructions, scripts and documentation. It does not grant rights over third-party images or the supplied source document. No affiliation or endorsement by referenced creators is implied. Use the references to develop original work, and retain source attribution when redistributing the collection.
+
+The worked example in `examples/franchisee-podcast/` includes three AI-assisted thumbnails created for Joel Kleber using the original studio/portrait photos and the identified style references. The public examples contain finished generated artwork and resized previews, not the original private photo collection. They illustrate the workflow and have no associated measured click-through or recruitment claims. Existing logos and branding remain attributable to their rights holders.
