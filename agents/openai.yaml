@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Titles & Thumbnails"
+  short_description: "Create titles and thumbnails from visual references"
+  default_prompt: "Use $youtube-title-thumbnail to develop three original title and thumbnail concepts for my next video, using the included visual references."

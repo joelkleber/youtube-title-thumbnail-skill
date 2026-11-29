@@ -1,0 +1,1525 @@
+{
+  "version": "1.0.0",
+  "updated_date": "2026-11-29",
+  "images": [
+    {
+      "kind": "channel-thumbnail",
+      "number": 1,
+      "title": "The New Era of Social Media Marketing",
+      "path": "references/library/orenmeetsworld/2026-11-27/01-The-New-Era-of-Social-Media-Marketing-M4Pre4GRX7Y.jpg",
+      "sha256": "0d72a8d4375e1a901552f305f8032b9a50ea34d511b4a0ccc138d7c919adae7b",
+      "video_url": "https://www.youtube.com/watch?v=M4Pre4GRX7Y",
+      "thumbnail_url": "https://i.ytimg.com/vi/M4Pre4GRX7Y/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 2,
+      "title": "Why Your Marketing Never Goes Viral (and How to Fix It)",
+      "path": "references/library/orenmeetsworld/2026-11-27/02-Why-Your-Marketing-Never-Goes-Viral-and-How-to-Fix-It-DmDxZfTBFs0.jpg",
+      "sha256": "a7dcbf3aebe64d9fae1833d5890ab56b5e6aac88be0bd1b9929ec1420c9420f2",
+      "video_url": "https://www.youtube.com/watch?v=DmDxZfTBFs0",
+      "thumbnail_url": "https://i.ytimg.com/vi/DmDxZfTBFs0/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 3,
+      "title": "The Psychology Behind Why We Buy (Gen-Z vs Millennials)",
+      "path": "references/library/orenmeetsworld/2026-11-27/03-The-Psychology-Behind-Why-We-Buy-Gen-Z-vs-Millennials-wBM6b4MRCv0.jpg",
+      "sha256": "075092c7b1bd5f75725b7058146dbc353d953526bcbc52378615c2393d868396",
+      "video_url": "https://www.youtube.com/watch?v=wBM6b4MRCv0",
+      "thumbnail_url": "https://i.ytimg.com/vi/wBM6b4MRCv0/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 4,
+      "title": "it’s boring, but it’ll make you more money than anything else in marketing",
+      "path": "references/library/orenmeetsworld/2026-11-27/04-it-s-boring-but-it-ll-make-you-more-money-than-anything-else-in-marketing-tBySJTvEz6Q.jpg",
+      "sha256": "b2781318b43555e7c239b88070127a7c837728dd1d30b9fb0afea6c3000fa18c",
+      "video_url": "https://www.youtube.com/watch?v=tBySJTvEz6Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/tBySJTvEz6Q/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 5,
+      "title": "Why People Are Obsessed With Luxury Brands (Dior Case Study)",
+      "path": "references/library/orenmeetsworld/2026-11-27/05-Why-People-Are-Obsessed-With-Luxury-Brands-Dior-Case-Study-E-RHiBrU1KI.jpg",
+      "sha256": "ec8021a223310440a19deb3943480fe8ad21355c8e153eebc940cd0cd81a3e61",
+      "video_url": "https://www.youtube.com/watch?v=E-RHiBrU1KI",
+      "thumbnail_url": "https://i.ytimg.com/vi/E-RHiBrU1KI/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 6,
+      "title": "How to become a one person content machine in 2026",
+      "path": "references/library/orenmeetsworld/2026-11-27/06-How-to-become-a-one-person-content-machine-in-2026-Aq-saHaIlEw.jpg",
+      "sha256": "a2440c41616120b011a1c158dc62b893d5d549e71d83829c49b172958da7f466",
+      "video_url": "https://www.youtube.com/watch?v=Aq-saHaIlEw",
+      "thumbnail_url": "https://i.ytimg.com/vi/Aq-saHaIlEw/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 7,
+      "title": "What working in marketing is ACTUALLY like in 2026",
+      "path": "references/library/orenmeetsworld/2026-11-27/07-What-working-in-marketing-is-ACTUALLY-like-in-2026-W9EQVL5zUvk.jpg",
+      "sha256": "f89f61513a20f43a6987ac4a036d19b5877a9e6153a7f7ed7904f2a542911ade",
+      "video_url": "https://www.youtube.com/watch?v=W9EQVL5zUvk",
+      "thumbnail_url": "https://i.ytimg.com/vi/W9EQVL5zUvk/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 8,
+      "title": "The Most Valuable Marketing Training You'll Ever Watch",
+      "path": "references/library/orenmeetsworld/2026-11-27/08-The-Most-Valuable-Marketing-Training-You-ll-Ever-Watch-daCB1kVOtMA.jpg",
+      "sha256": "a3e1ffe72a937ed24f6c8f6cd7b2b3876988da43d609cfe0678ade3893dc6978",
+      "video_url": "https://www.youtube.com/watch?v=daCB1kVOtMA",
+      "thumbnail_url": "https://i.ytimg.com/vi/daCB1kVOtMA/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 9,
+      "title": "The Art Direction of a Luxury Personal Brand",
+      "path": "references/library/orenmeetsworld/2026-11-27/09-The-Art-Direction-of-a-Luxury-Personal-Brand-PccrCJX5AuQ.jpg",
+      "sha256": "e9d7f73b87665ae64a497e32a1de26cece4dfe91656288017a0759c3a3ca8e29",
+      "video_url": "https://www.youtube.com/watch?v=PccrCJX5AuQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/PccrCJX5AuQ/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 10,
+      "title": "how does everyone afford these luxury lives?",
+      "path": "references/library/orenmeetsworld/2026-11-27/10-how-does-everyone-afford-these-luxury-lives-eipxFbEO6rA.jpg",
+      "sha256": "1cca62b910ed30539146d3171d91d27ef70706d8c6f78f3f03bae31f0176fb70",
+      "video_url": "https://www.youtube.com/watch?v=eipxFbEO6rA",
+      "thumbnail_url": "https://i.ytimg.com/vi/eipxFbEO6rA/maxresdefault.jpg",
+      "channel": "orenmeetsworld",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 1,
+      "title": "Only 6 Types of Personal Brands Will Survive AI",
+      "path": "references/library/kallawaymarketing/2026-11-27/01-Only-6-Types-of-Personal-Brands-Will-Survive-AI-f69ZH_2jgHI.jpg",
+      "sha256": "27c289dcabfafd63eefa77b7435041073c3e6d057550e02dfdf0685d774bd667",
+      "video_url": "https://www.youtube.com/watch?v=f69ZH_2jgHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/f69ZH_2jgHI/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 2,
+      "title": "The Dark Psychology of Cult Personal Brands (And How to Build One)",
+      "path": "references/library/kallawaymarketing/2026-11-27/02-The-Dark-Psychology-of-Cult-Personal-Brands-And-How-to-Build-One-5u26_Y9Y8c4.jpg",
+      "sha256": "2905a1cbddff84337e44c9548be57054d4e94dfeca4c00e6b906ff730a142f6f",
+      "video_url": "https://www.youtube.com/watch?v=5u26_Y9Y8c4",
+      "thumbnail_url": "https://i.ytimg.com/vi/5u26_Y9Y8c4/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 3,
+      "title": "How to create hooks better than 99% of people",
+      "path": "references/library/kallawaymarketing/2026-11-27/03-How-to-create-hooks-better-than-99-of-people-nok9rnFQcb4.jpg",
+      "sha256": "b02007729c3cf7160a3e3b8178dae6f09aba79f8ef653f089c43067710a4cbfc",
+      "video_url": "https://www.youtube.com/watch?v=nok9rnFQcb4",
+      "thumbnail_url": "https://i.ytimg.com/vi/nok9rnFQcb4/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 4,
+      "title": "You Will Hate This, But It’ll Grow Your Social Media 10x Faster",
+      "path": "references/library/kallawaymarketing/2026-11-27/04-You-Will-Hate-This-But-It-ll-Grow-Your-Social-Media-10x-Faster-tKRDZqXgLcQ.jpg",
+      "sha256": "e0b55006c30d8606b9c5d72be88195c7f6262201e1826fd03b00caeccdfb1797",
+      "video_url": "https://www.youtube.com/watch?v=tKRDZqXgLcQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/tKRDZqXgLcQ/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 5,
+      "title": "Give Me 24 Minutes, I'll Give You 10,000 Hours of Content Strategy",
+      "path": "references/library/kallawaymarketing/2026-11-27/05-Give-Me-24-Minutes-I-ll-Give-You-10-000-Hours-of-Content-Strategy-w-RgtfUnYVo.jpg",
+      "sha256": "6e3a2d4ed107a22fa97688c8da88b9f0adf295533277125f6f1c26d87cd2f52f",
+      "video_url": "https://www.youtube.com/watch?v=w-RgtfUnYVo",
+      "thumbnail_url": "https://i.ytimg.com/vi/w-RgtfUnYVo/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 6,
+      "title": "How to Master Storytelling (Beginner to Advanced)",
+      "path": "references/library/kallawaymarketing/2026-11-27/06-How-to-Master-Storytelling-Beginner-to-Advanced-WluuZB_ck9Q.jpg",
+      "sha256": "63a4660a8da2d56bebda45b73c02327d1cbeb61899726208f5a5138d1a8fb232",
+      "video_url": "https://www.youtube.com/watch?v=WluuZB_ck9Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/WluuZB_ck9Q/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 7,
+      "title": "7 Claude Skills So Powerful They Feel Illegal (It'll Blow Up Your Social Media)",
+      "path": "references/library/kallawaymarketing/2026-11-27/07-7-Claude-Skills-So-Powerful-They-Feel-Illegal-It-ll-Blow-Up-Your-Social-Media-gEdt3AGLWjI.jpg",
+      "sha256": "57f3af20685c4ea9d83575bd1c609efb399367528a977863eb4561068d98a670",
+      "video_url": "https://www.youtube.com/watch?v=gEdt3AGLWjI",
+      "thumbnail_url": "https://i.ytimg.com/vi/gEdt3AGLWjI/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 8,
+      "title": "The ‘Invisible’ Hook That Makes Your Videos Impossible to Skip (Subliminal Influence)",
+      "path": "references/library/kallawaymarketing/2026-11-27/08-The-Invisible-Hook-That-Makes-Your-Videos-Impossible-to-Skip-Subliminal-Influence-vmsDhY9ITlI.jpg",
+      "sha256": "c5147287cb9356c837b053d1937be0857bb8c7ac2b2dcc7e956649eebba0818a",
+      "video_url": "https://www.youtube.com/watch?v=vmsDhY9ITlI",
+      "thumbnail_url": "https://i.ytimg.com/vi/vmsDhY9ITlI/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 9,
+      "title": "If I only had 90 days to build a personal brand, I’d do this",
+      "path": "references/library/kallawaymarketing/2026-11-27/09-If-I-only-had-90-days-to-build-a-personal-brand-I-d-do-this-S-7VkwSU0gs.jpg",
+      "sha256": "9ffd27ce4eeef0b6b8b48f1ed78660eace0c67dea23fc6ffcc3f66fe964dd308",
+      "video_url": "https://www.youtube.com/watch?v=S-7VkwSU0gs",
+      "thumbnail_url": "https://i.ytimg.com/vi/S-7VkwSU0gs/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 10,
+      "title": "I Reversed Engineered Social Media Algorithms",
+      "path": "references/library/kallawaymarketing/2026-11-27/10-I-Reversed-Engineered-Social-Media-Algorithms-94ezZMYPzls.jpg",
+      "sha256": "4ea6e2443b6e5ec621809118ca5a7921dab1ebb5cc553723fdfc5879f988c858",
+      "video_url": "https://www.youtube.com/watch?v=94ezZMYPzls",
+      "thumbnail_url": "https://i.ytimg.com/vi/94ezZMYPzls/maxresdefault.jpg",
+      "channel": "kallawaymarketing",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 1,
+      "title": "The 9-5 Trap, Explained",
+      "path": "references/library/aliabdaal/2026-11-27/01-The-9-5-Trap-Explained-vghv2DLGvVg.jpg",
+      "sha256": "450ba36f824ea463248fd0a09ae52a7af48fe2341a5f6c04b9ba50d1c173aa66",
+      "video_url": "https://www.youtube.com/watch?v=vghv2DLGvVg",
+      "thumbnail_url": "https://i.ytimg.com/vi/vghv2DLGvVg/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 2,
+      "title": "If I Lost Everything, Here's EXACTLY How I'd Make $100K Fast",
+      "path": "references/library/aliabdaal/2026-11-27/02-If-I-Lost-Everything-Here-s-EXACTLY-How-I-d-Make-100K-Fast-PiwBdhcpsxQ.jpg",
+      "sha256": "12bdffc5ae2e1f97c6a83d3caa920cca9c664c5cfdbc4937d598609d1d092e64",
+      "video_url": "https://www.youtube.com/watch?v=PiwBdhcpsxQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/PiwBdhcpsxQ/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 3,
+      "title": "This One AI Prompt Will Organise Your Entire Life",
+      "path": "references/library/aliabdaal/2026-11-27/03-This-One-AI-Prompt-Will-Organise-Your-Entire-Life-Y0-xv7bNVvU.jpg",
+      "sha256": "ab2fa4d81d99cd9a02adb9feebdaf5b7a3491449c7948a8a5141d9bf0de65f98",
+      "video_url": "https://www.youtube.com/watch?v=Y0-xv7bNVvU",
+      "thumbnail_url": "https://i.ytimg.com/vi/Y0-xv7bNVvU/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 4,
+      "title": "If I Started a Business While Working Full-Time, I'd Do This",
+      "path": "references/library/aliabdaal/2026-11-27/04-If-I-Started-a-Business-While-Working-Full-Time-I-d-Do-This-L9GHmwO4-uw.jpg",
+      "sha256": "09c038f2666755c6df3072fe29c2c0ae832e2339789bbb393cc0eea139bf5e67",
+      "video_url": "https://www.youtube.com/watch?v=L9GHmwO4-uw",
+      "thumbnail_url": "https://i.ytimg.com/vi/L9GHmwO4-uw/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 5,
+      "title": "Everything I Wish I Knew Before Starting a Business",
+      "path": "references/library/aliabdaal/2026-11-27/05-Everything-I-Wish-I-Knew-Before-Starting-a-Business-G2tBWRHif6Q.jpg",
+      "sha256": "4657042bceb2f62e9a6b336b7e4f0854767384d3b5ec54ab59e09184c16b989b",
+      "video_url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/G2tBWRHif6Q/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 6,
+      "title": "I Ranked Every Productivity Tool From Worst to Best",
+      "path": "references/library/aliabdaal/2026-11-27/06-I-Ranked-Every-Productivity-Tool-From-Worst-to-Best-uRCskQbL1KY.jpg",
+      "sha256": "053513ce386c00f40cc850d7200b5bf09ee4854281e6c16a7f35548f62adcebc",
+      "video_url": "https://www.youtube.com/watch?v=uRCskQbL1KY",
+      "thumbnail_url": "https://i.ytimg.com/vi/uRCskQbL1KY/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 7,
+      "title": "The Most Valuable Sales Training You’ll Ever Watch",
+      "path": "references/library/aliabdaal/2026-11-27/07-The-Most-Valuable-Sales-Training-You-ll-Ever-Watch-DDB7E6aUJa8.jpg",
+      "sha256": "707c0856fff157c3ea52c7b72fa9a88e3fb66145015941040f8b4e74af4f1d7c",
+      "video_url": "https://www.youtube.com/watch?v=DDB7E6aUJa8",
+      "thumbnail_url": "https://i.ytimg.com/vi/DDB7E6aUJa8/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 8,
+      "title": "Everything's Changing - 2026 Life Update",
+      "path": "references/library/aliabdaal/2026-11-27/08-Everything-s-Changing-2026-Life-Update-DrZNvkOgZRE.jpg",
+      "sha256": "87204f3e2252ec27ea3ab14068e570ff0f5cf4ae6efe6bd8dfee81552fc85a0e",
+      "video_url": "https://www.youtube.com/watch?v=DrZNvkOgZRE",
+      "thumbnail_url": "https://i.ytimg.com/vi/DrZNvkOgZRE/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 9,
+      "title": "I Tried Fully Automating My Video Editing With AI (RAW RESULTS)",
+      "path": "references/library/aliabdaal/2026-11-27/09-I-Tried-Fully-Automating-My-Video-Editing-With-AI-RAW-RESULTS-C0jOKDJtK9s.jpg",
+      "sha256": "e32496ea91dfd81aa9d5860d8425a8a39bbc8ec15dcec7488e7e2f11c9fa493b",
+      "video_url": "https://www.youtube.com/watch?v=C0jOKDJtK9s",
+      "thumbnail_url": "https://i.ytimg.com/vi/C0jOKDJtK9s/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "channel-thumbnail",
+      "number": 10,
+      "title": "Brutally Honest Advice About Productivity in 26 Minutes",
+      "path": "references/library/aliabdaal/2026-11-27/10-Brutally-Honest-Advice-About-Productivity-in-26-Minutes-BNRfzI6E1Es.jpg",
+      "sha256": "2100b3af9c5543a0961985b3c569065ce72b67b79bf26301901bec6b05c36968",
+      "video_url": "https://www.youtube.com/watch?v=BNRfzI6E1Es",
+      "thumbnail_url": "https://i.ytimg.com/vi/BNRfzI6E1Es/maxresdefault.jpg",
+      "channel": "aliabdaal",
+      "collected_date": "2026-11-27"
+    },
+    {
+      "kind": "example-board",
+      "number": 1,
+      "title": "I Bought Every [Something]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHP0a4AAUSmr.jpg",
+      "sha256": "10e065b1335ed102254ced8210e7866203df92a65543474737be5a35ccfdfa81",
+      "note": "Collections, abundance, a presenter and one clear product focus.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 2,
+      "title": "I Locked Myself in a Room Until [Goal]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHP3a8AAKe27.jpg",
+      "sha256": "9a09180a4676316b99b5b6d81b709f60483521e38e852a0435dd5684fd06103b",
+      "note": "A contained challenge, visible work setting and clear stakes.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 3,
+      "title": "The Entire History of [Subject]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHStaIAALNhD.jpg",
+      "sha256": "c1633cfd8fcae2de43a99a75b7764138f603714c1d95fa3f726848822c19bad4",
+      "note": "Time-spanning imagery, eras and a clear central subject.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 4,
+      "title": "How I Went from [Undesirable] to [Desirable]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPqaEAAOYU_.jpg",
+      "sha256": "38ca0728514e0887d533d95e557011d663bccd190ba450e028125fc8bee4be9b",
+      "note": "Before-and-after contrast with a face, transition or directional arrow.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 5,
+      "title": "[Number] Harsh Truths I Wish I Knew at [Age]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHSnbMAEX0gn.jpg",
+      "sha256": "b21c75f5de188b778ccced2787bc257ad4c4d1dd578d093cc02b191a160be288",
+      "note": "Direct personal advice, expressive portraits and a short provocative phrase.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 6,
+      "title": "[X] Years of [Field] Knowledge in [Time]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHS1aYAAssLP.jpg",
+      "sha256": "0fb17f74ed8749d344e4161223a0c5e22a43f196f769a8a947f4c8da3475232d",
+      "note": "Experience compressed into a clear lesson; expert portraits and teaching cues.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 7,
+      "title": "[Challenge], to Prove It Is Not Luck",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHS1aEAA3NK4.jpg",
+      "sha256": "4aea64d6c9581a8984f72aed126467758504e32127de439ba4b21e569a7e3c42",
+      "note": "A visible challenge and tangible evidence; claims require actual support.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 8,
+      "title": "If I Was Starting [Thing] from Scratch, I Would Do This",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPsboAAiMkn.jpg",
+      "sha256": "3263d3be124a297897c98fe9c3b6ee4cb5d1df63718e575b39e318627c9ec5ef",
+      "note": "A starting point, decisive recommendation and simple contrast.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 9,
+      "title": "I Ranked Every [Subject]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHSvaQAAsk98.jpg",
+      "sha256": "b345c30b5d200abd42c950674300cd1f78dfab7b4fafb8feac8217ac9fc122f4",
+      "note": "Comparison, multiple category objects and a clear presenter reaction.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 10,
+      "title": "The [Adjective] Way to [Result]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHSvaYAAmbMc.jpg",
+      "sha256": "6d364a4b8ec9a04ae177ca849d26c78cc1d570079a52b90958fb0179c64697a9",
+      "note": "A specific result paired with a short practical visual promise.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 11,
+      "title": "[Activity] Was Hard Until [Variable / Number]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHSubsAAe1MD.jpg",
+      "sha256": "aab8a008ebb632ba742cf424353d0aef6554d0ebe77371f1b99a42cf54d6d904",
+      "note": "A turning point, a system or a visual explanation of the mechanism.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 12,
+      "title": "How Good / Bad Is [Person / Thing] Actually?",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPqbsAEnlMn.jpg",
+      "sha256": "4000885bb491cee7347736fd7b487990a0f72a242e06b38db799b201757fc195",
+      "note": "A recognisable subject, inspection and an open evaluative question.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 13,
+      "title": "I Asked [Group] [Question]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHP9bgAANcNp.jpg",
+      "sha256": "4e8b0f75e3df02f131c3d18f110acf71a7d4292a7b91aa69299a1597d666a10c",
+      "note": "Two-person interaction with a clear question and authentic expressions.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 14,
+      "title": "The Satisfying Downfall of [Subject]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHS6bkAA90eQ.jpg",
+      "sha256": "e47911dddf0ddad91b0c52012432c1c7b84eb063f8a41141d8d79265ac420483",
+      "note": "A story of decline using a central portrait and supporting context.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 15,
+      "title": "[Number] [Group] vs [Number] [Group]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPqbsAAE1NH.jpg",
+      "sha256": "868bc9dcc1afc49f254bcd6994a4601b70bc1a76e02fa0d05d60b7b32ca23377",
+      "note": "Opposing groups, a clear central participant and visible comparison.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 16,
+      "title": "If You Do Not Understand X, You Do Not Understand Y",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPqa4AAruYb.jpg",
+      "sha256": "30990f367554e7dbed5e32ca93af00a11cd281bd62c494c9874a47df41029a8c",
+      "note": "An underlying mechanism explained through diagrams or relevant visual context.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 17,
+      "title": "I [Action] [Subject] from Every [Scope]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPuacAAPG8Y.jpg",
+      "sha256": "f271ee0cf440d3c7becb1e2ff0493e840662478a53b22133f4850fa39348c976",
+      "note": "Breadth shown through multiple objects or contrasting examples.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 18,
+      "title": "I Turned [Something] into [Something]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHSzbsAAPPGt.jpg",
+      "sha256": "f678cd44240e4f6b35977338ebc419c72146d88a18e45441c2125eda1c3c1e7c",
+      "note": "A clear transformation between starting point and outcome.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 19,
+      "title": "[Platform] Big Update Changed Everything for [Group]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHPqaIAA6aIU.jpg",
+      "sha256": "06700f49fbae49ae8951291323c9c51847689b87b9d154b78159f89e81cfaa46",
+      "note": "A familiar symbol and a bold visual change; the update must be real.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 20,
+      "title": "In [Number] Minutes, You Will Understand [Big Topic]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKtHS0bgAAlL9w.jpg",
+      "sha256": "ebe9cf5d6c08a7bd04171445c59eded49b41ce037c212ab4fa2726fd9832701b",
+      "note": "A central teacher and contextual collage; use the actual video duration.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 21,
+      "title": "Understand X / Understand Y; Give Me [Minutes / Seconds]",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKP32FbkAA8Mv2.jpg",
+      "sha256": "3259c464d4a0e5a397df44d44573093ba21cc4914ed28e7f9a5365e093406b2b",
+      "note": "Two format groups: explanatory teaching boards and a bounded time commitment.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 22,
+      "title": "It Is Boring, But; How I Would",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKP1WKbIAA0ph1.jpg",
+      "sha256": "a72e5495d99d988dbae3eb0e0f96f01dde02088e63d903d0c9abbe79c3953a13",
+      "note": "Two format groups: counterintuitive practical value and an expert personal plan.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "example-board",
+      "number": 23,
+      "title": "I Am Begging You; The Only Guide / Advice / Strategy",
+      "path": "references/library/title-thumbnail-examples/2026-11-29/HYKP3BiaQAAFvyM.jpg",
+      "sha256": "3d954beb2c03f6caed29bb1ad289e76b6bc2fff983ac34467d765a4cda30e51c",
+      "note": "Two format groups: urgent personal advice and a comprehensive instructional resource.",
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 1,
+      "title": "Formats 01-04",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAB7qa4AAit_U.jpg",
+      "sha256": "0df6d2ce56f1585801db598373237008419269454a95a08f88b0e5f906c14150",
+      "format_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "formulas": [
+        "Something Weird Is Happening In [Place / Group]",
+        "It's [Painful Adjective], But It'll [Desired Outcome]",
+        "Give Me [X Minutes] And I'll Make You [Dangerously / Disgustingly] Good At [Skill]",
+        "I Gave Myself [30 Days] To [Ambitious Goal]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 2,
+      "title": "Formats 05-08",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQACNhbQAAZfdF.jpg",
+      "sha256": "8ea6d7c3117142f80624738bf208045e8b8f506e925fd0127cc9b7c34016f788",
+      "format_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "formulas": [
+        "I Tried [Thing] For [Time Period] (This Is What Happened)",
+        "[Number] Things That Are No Longer Worth Your Money",
+        "The New Era Of [Topic] Has Just Begun",
+        "I'm [Age]. If You're In Your [Age]s, Watch This"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 3,
+      "title": "Formats 09-12",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQACaybkAA03Az.jpg",
+      "sha256": "4e1dce26e407792c6bfdabd6f7883241753566b2a0ed5176732426743cb915b6",
+      "format_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "formulas": [
+        "Unfortunately, [Difficult Goal] Really Is This Simple",
+        "[Skill] Is Hard Until You [Learn This]",
+        "How To [Train / Trick] Your Brain To [Do Hard Things]",
+        "This [Video / Message] Will Find You Right Before [Something Good Happens]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 4,
+      "title": "Formats 13-16",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQACqdbgAA87Kf.jpg",
+      "sha256": "c9a443e514e9f73478f5acce9106575161f4df8f0d9e7389bb1e38319cff145f",
+      "format_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "formulas": [
+        "The Rise And Fall Of [Person / Brand]",
+        "I Wasted [Time] [Doing Thing] (Until I Learned This)",
+        "Don't Buy [Product] Until You Watch This",
+        "Ranking Every [Category] From Worst To Best"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 5,
+      "title": "Formats 17-20",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAC6jbwAAqgmD.jpg",
+      "sha256": "bda15fe9090f2424baf6ee5705e786b7df52e9147c163f2ef286653889e2630c",
+      "format_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "formulas": [
+        "The Psychology Of People Who [Behavior]",
+        "The Dark Side Of [Topic]",
+        "Stop [Common Habit] (Do This Instead)",
+        "How I Would [Achieve Goal] (If I Had To Start Over)"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 6,
+      "title": "Formats 21-24",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQADJda8AAQLUR.jpg",
+      "sha256": "84522216c60daa499cd16cdf3371a92ac874bff83f4bc7d13c31ad76cf2084fb",
+      "format_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "formulas": [
+        "How [Business / Company] Actually Makes Money",
+        "This [Store / Product] Makes $[Revenue]/[Period]... Here's How",
+        "I [Survived / Spent] 24 Hours [In Place / With Person]",
+        "I Ate [The Cheapest / Most Expensive / Only X] For 24 Hours"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 7,
+      "title": "Formats 25-28",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQADXkaoAA7NFF.jpg",
+      "sha256": "c6c475d6cf0a27b2c85b4d84b0c59615b1ee4e62df66ca3cd3aba4fef79f353b",
+      "format_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "formulas": [
+        "I Studied [Number] [Type Of People]. Here's What They All Do",
+        "Why [Thing] Got So Expensive",
+        "The [Thing] Nobody Talks About",
+        "What [Extreme Experience] Actually Feels Like"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 8,
+      "title": "Formats 29-32",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQADkrboAE9fyL.jpg",
+      "sha256": "bbd8693b252ad4a6006d38eda9579347d815d872a01e668a90af4e252f37d9fd",
+      "format_numbers": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "formulas": [
+        "The Death Of [Thing]",
+        "[Tool / Update] Just Changed Everything",
+        "Every [Category] Explained In [X] Minutes",
+        "[X] Years Of [Skill] Knowledge In [Y] Minutes"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 9,
+      "title": "Formats 33-36",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQADyea0AAVJ7b.jpg",
+      "sha256": "14225eb3e1c8e6fb0bb7e636606fb68a714d68652c23d2c938770b728a2b8ea3",
+      "format_numbers": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "formulas": [
+        "I Was Wrong About [Thing]",
+        "I [Bought / Learned / Tried] [Thing] So You Don't Have To",
+        "The [Real] Problem With [Thing]",
+        "How To [Be So Productive / Change Your Body So Fast] It Feels Illegal"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 10,
+      "title": "Formats 37-40",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAEDubgAA1S9P.jpg",
+      "sha256": "944d77be5facc5bcd59ae6e3d949b24c50b2fbb2016de286d8b475aeaf8a654a",
+      "format_numbers": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "formulas": [
+        "[Number] [Tricks / Tools] That Feel Illegal To Know",
+        "I Built [Impressive Thing] In [Short Time]",
+        "The Most [Extreme Adjective] [Things] In [Domain] History",
+        "What [Really] Happened To [Person / Brand]?"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 11,
+      "title": "Formats 41-44",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAESrbYAAp0vV.jpg",
+      "sha256": "3a508a4c15ec92f2d55e6fc02d5c42591eec9a86dc3ac653c4ebab8f911b6179",
+      "format_numbers": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "formulas": [
+        "[Number] Things I Wish I Knew Before [Milestone]",
+        "Why Rich People [Surprising Behavior]",
+        "The #1 [Topic] Mistake [Most People] Make",
+        "I Quit My [Job] [To Do Thing]. Here's What Happened"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 12,
+      "title": "Formats 45-48",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAEh8asAAVxKv.jpg",
+      "sha256": "4b59ba1be436530fc7f278e47a98f245ab043ba100c750ea984e0274abb53f56",
+      "format_numbers": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "formulas": [
+        "How To ACTUALLY [Achieve Goal]",
+        "1 vs [Huge Amount] [Thing]",
+        "I Am (Politely) Begging You To [Action] Before It's Too Late",
+        "[Bold Personal Statement]. Here's Why."
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 13,
+      "title": "Formats 49-52",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAEwfacAAV5WI.jpg",
+      "sha256": "3dc6f947c6748c9472d357605eb4b9045ffb44f9119fee13f32c6205acadcc6d",
+      "format_numbers": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "formulas": [
+        "If You [Love Thing / Needed This Today], Here's Why",
+        "I Tested Every [Category]",
+        "This Is Why You [Still] [Can't / Don't] [Skill]",
+        "If I [Started / Wanted To] [Goal] In [Year], I'd Do This"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 14,
+      "title": "Formats 53-56",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAE-faYAAhybW.jpg",
+      "sha256": "4dd3d076bfa4b412d2d0b82c6b801fa72420c8dce58300553daf0c3504432ca4",
+      "format_numbers": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "formulas": [
+        "Inside [Place's Most] [Superlative] [Place/ Thing]",
+        "The World's Most [Forbidden / Dangerous] Places",
+        "Watch This If You [Feel Stuck / Are In A Slump]",
+        "The [Boring] Secret [Behind / That] [Desired Result]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 15,
+      "title": "Formats 57-60",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAFQaacAAUY80.jpg",
+      "sha256": "676b5fe6bfe9a58a21dc6aee3fda6aaaf2d0b2f52894ddfcb5cbb8e93d149c09",
+      "format_numbers": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "formulas": [
+        "How [Company / Person] Changed [Thing] - The Untold Story",
+        "The Untold Story Of [Subject]",
+        "I Ate [Nothing But / Only] [Food Or Restaurant] For [Time Period]",
+        "Why You Should Never [Action]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 16,
+      "title": "Formats 61-64",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAFgnaUAA7YQO.jpg",
+      "sha256": "b9f4a4a2fd2af3b017553e6757b9763c24423d2146ac4655810d77f052543855",
+      "format_numbers": [
+        61,
+        62,
+        63,
+        64
+      ],
+      "formulas": [
+        "The Ultimate Beginner's Guide To [Topic]",
+        "[Number] Of The Most [Adjective] Books [For Outcome]",
+        "Is [Thing] Still Worth It In [Year]?",
+        "[99% / 0.1%] Of People [Know / Don't Know] These [Number] [Tricks]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 17,
+      "title": "Formats 65-68",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAFwKbIAAaqz2.jpg",
+      "sha256": "562c168408b20de097ec1544adbd12967a0bce47a3baf03f02a23921e5e4a3c9",
+      "format_numbers": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "formulas": [
+        "I Analyzed [Big Number] [Things]. Here's What I Found",
+        "[Place] Is Hiding Something Nobody Talks About",
+        "They're Lying To You About [Thing]",
+        "The REAL Reason [Something Happens]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 18,
+      "title": "Formats 73-76",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAGQkacAA77en.jpg",
+      "sha256": "fb4b5c5ce109f5226e9aeef9eb80a1e0eb485c0061972671d66d39ac02324347",
+      "format_numbers": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "formulas": [
+        "Why Everyone [Is Suddenly / Quietly] [Doing Thing]",
+        "The Hidden Cost Of [Thing]",
+        "This Will Change How You See [Subject] [Forever]",
+        "[Topic]: Everything You Need To Know"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 19,
+      "title": "Formats 77-80",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAGeYbgAEolHU.jpg",
+      "sha256": "fdcf55e8d28d7d07f81c39708f2755cc9571fb7c390fb5554f1bbc0bf70bceb6",
+      "format_numbers": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "formulas": [
+        "Why I Stopped [Doing Thing]",
+        "The 7 Levels Of [Category]",
+        "How [Everyday Thing] Actually Works",
+        "[Product] - [Time] Later: An Honest Review"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 20,
+      "title": "Formats 81-84",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAGsja4AA1MeO.jpg",
+      "sha256": "9a12948794724d86ed967ea24d247839cedcc70e0456c5aa4953d32c9b998539",
+      "format_numbers": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "formulas": [
+        "I Paid $[Amount] For [Thing]. Here's What Happened",
+        "The Easiest Way To [Achieve Goal]",
+        "I Hired [Expert / Pro] To [Unexpected Task]",
+        "Exposing [Every Secret In / The Truth About] [Thing]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 21,
+      "title": "Formats 85-88",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAG8na4AAdUiL.jpg",
+      "sha256": "9d0abb4b8ba26724c319d60a2cb95227bceae66afa4e7e13e08ded5c879cdd6e",
+      "format_numbers": [
+        85,
+        86,
+        87,
+        88
+      ],
+      "formulas": [
+        "[Product]: Hidden Features [You're Not Using]",
+        "The Most Underrated [Thing] In [Domain]",
+        "[Topic] That Make(s) No Sense",
+        "It Took Me [Years] To Learn What I'll Teach You In [Minutes]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 22,
+      "title": "Formats 89-92",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAHOEboAA4fIS.jpg",
+      "sha256": "9d34a148b9d04a5688d0c96c8a83b1203b39fa65ff8dae7592c1e37fd22928c6",
+      "format_numbers": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "formulas": [
+        "You're Wasting [X%] Of Your [Thing]",
+        "I Tested Viral [Thing]",
+        "You Need To Stop [Doing Thing]",
+        "The Biggest [Lie / Scam] In [Domain] History"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 23,
+      "title": "Formats 93-96",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAHcxaAAE8p3l.jpg",
+      "sha256": "0f4a90e75b0e3cd433bf3e5ca206214fb5907986004a764b992aeac2c5511748",
+      "format_numbers": [
+        93,
+        94,
+        95,
+        96
+      ],
+      "formulas": [
+        "The ENTIRE History Of [Place] In [X] Minutes",
+        "What Nobody Tells You About [Experience]",
+        "Who Is The Best [Role] In [Group]?",
+        "The Complete Guide To [Topic]"
+      ],
+      "added_date": "2026-11-29"
+    },
+    {
+      "kind": "numbered-board",
+      "number": 24,
+      "title": "Formats 97-100",
+      "path": "references/library/numbered-title-boards/2026-11-29/HXQAHsTbMAE3RZ8.jpg",
+      "sha256": "1abc66fe6b25586e670b18ee75fe6b204c63049c664316d832d102b378ccee46",
+      "format_numbers": [
+        97,
+        98,
+        99,
+        100
+      ],
+      "formulas": [
+        "Everything Wrong With [Thing]",
+        "Everything You Missed In [Movie / Show]",
+        "THIS Is How You [Do Something Right / Waste Talent]",
+        "You're Not [Lazy / Behind]. You're [Real Reason]"
+      ],
+      "added_date": "2026-11-29"
+    }
+  ],
+  "formats": [
+    {
+      "number": 1,
+      "title": "Something Weird Is Happening In [Place / Group]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAB7qa4AAit_U.jpg"
+    },
+    {
+      "number": 2,
+      "title": "It's [Painful Adjective], But It'll [Desired Outcome]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAB7qa4AAit_U.jpg"
+    },
+    {
+      "number": 3,
+      "title": "Give Me [X Minutes] And I'll Make You [Dangerously / Disgustingly] Good At [Skill]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAB7qa4AAit_U.jpg"
+    },
+    {
+      "number": 4,
+      "title": "I Gave Myself [30 Days] To [Ambitious Goal]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAB7qa4AAit_U.jpg"
+    },
+    {
+      "number": 5,
+      "title": "I Tried [Thing] For [Time Period] (This Is What Happened)",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACNhbQAAZfdF.jpg"
+    },
+    {
+      "number": 6,
+      "title": "[Number] Things That Are No Longer Worth Your Money",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACNhbQAAZfdF.jpg"
+    },
+    {
+      "number": 7,
+      "title": "The New Era Of [Topic] Has Just Begun",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACNhbQAAZfdF.jpg"
+    },
+    {
+      "number": 8,
+      "title": "I'm [Age]. If You're In Your [Age]s, Watch This",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACNhbQAAZfdF.jpg"
+    },
+    {
+      "number": 9,
+      "title": "Unfortunately, [Difficult Goal] Really Is This Simple",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACaybkAA03Az.jpg"
+    },
+    {
+      "number": 10,
+      "title": "[Skill] Is Hard Until You [Learn This]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACaybkAA03Az.jpg"
+    },
+    {
+      "number": 11,
+      "title": "How To [Train / Trick] Your Brain To [Do Hard Things]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACaybkAA03Az.jpg"
+    },
+    {
+      "number": 12,
+      "title": "This [Video / Message] Will Find You Right Before [Something Good Happens]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACaybkAA03Az.jpg"
+    },
+    {
+      "number": 13,
+      "title": "The Rise And Fall Of [Person / Brand]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACqdbgAA87Kf.jpg"
+    },
+    {
+      "number": 14,
+      "title": "I Wasted [Time] [Doing Thing] (Until I Learned This)",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACqdbgAA87Kf.jpg"
+    },
+    {
+      "number": 15,
+      "title": "Don't Buy [Product] Until You Watch This",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACqdbgAA87Kf.jpg"
+    },
+    {
+      "number": 16,
+      "title": "Ranking Every [Category] From Worst To Best",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQACqdbgAA87Kf.jpg"
+    },
+    {
+      "number": 17,
+      "title": "The Psychology Of People Who [Behavior]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAC6jbwAAqgmD.jpg"
+    },
+    {
+      "number": 18,
+      "title": "The Dark Side Of [Topic]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAC6jbwAAqgmD.jpg"
+    },
+    {
+      "number": 19,
+      "title": "Stop [Common Habit] (Do This Instead)",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAC6jbwAAqgmD.jpg"
+    },
+    {
+      "number": 20,
+      "title": "How I Would [Achieve Goal] (If I Had To Start Over)",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAC6jbwAAqgmD.jpg"
+    },
+    {
+      "number": 21,
+      "title": "How [Business / Company] Actually Makes Money",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADJda8AAQLUR.jpg"
+    },
+    {
+      "number": 22,
+      "title": "This [Store / Product] Makes $[Revenue]/[Period]... Here's How",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADJda8AAQLUR.jpg"
+    },
+    {
+      "number": 23,
+      "title": "I [Survived / Spent] 24 Hours [In Place / With Person]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADJda8AAQLUR.jpg"
+    },
+    {
+      "number": 24,
+      "title": "I Ate [The Cheapest / Most Expensive / Only X] For 24 Hours",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADJda8AAQLUR.jpg"
+    },
+    {
+      "number": 25,
+      "title": "I Studied [Number] [Type Of People]. Here's What They All Do",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADXkaoAA7NFF.jpg"
+    },
+    {
+      "number": 26,
+      "title": "Why [Thing] Got So Expensive",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADXkaoAA7NFF.jpg"
+    },
+    {
+      "number": 27,
+      "title": "The [Thing] Nobody Talks About",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADXkaoAA7NFF.jpg"
+    },
+    {
+      "number": 28,
+      "title": "What [Extreme Experience] Actually Feels Like",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADXkaoAA7NFF.jpg"
+    },
+    {
+      "number": 29,
+      "title": "The Death Of [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADkrboAE9fyL.jpg"
+    },
+    {
+      "number": 30,
+      "title": "[Tool / Update] Just Changed Everything",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADkrboAE9fyL.jpg"
+    },
+    {
+      "number": 31,
+      "title": "Every [Category] Explained In [X] Minutes",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADkrboAE9fyL.jpg"
+    },
+    {
+      "number": 32,
+      "title": "[X] Years Of [Skill] Knowledge In [Y] Minutes",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADkrboAE9fyL.jpg"
+    },
+    {
+      "number": 33,
+      "title": "I Was Wrong About [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADyea0AAVJ7b.jpg"
+    },
+    {
+      "number": 34,
+      "title": "I [Bought / Learned / Tried] [Thing] So You Don't Have To",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADyea0AAVJ7b.jpg"
+    },
+    {
+      "number": 35,
+      "title": "The [Real] Problem With [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADyea0AAVJ7b.jpg"
+    },
+    {
+      "number": 36,
+      "title": "How To [Be So Productive / Change Your Body So Fast] It Feels Illegal",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQADyea0AAVJ7b.jpg"
+    },
+    {
+      "number": 37,
+      "title": "[Number] [Tricks / Tools] That Feel Illegal To Know",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEDubgAA1S9P.jpg"
+    },
+    {
+      "number": 38,
+      "title": "I Built [Impressive Thing] In [Short Time]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEDubgAA1S9P.jpg"
+    },
+    {
+      "number": 39,
+      "title": "The Most [Extreme Adjective] [Things] In [Domain] History",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEDubgAA1S9P.jpg"
+    },
+    {
+      "number": 40,
+      "title": "What [Really] Happened To [Person / Brand]?",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEDubgAA1S9P.jpg"
+    },
+    {
+      "number": 41,
+      "title": "[Number] Things I Wish I Knew Before [Milestone]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAESrbYAAp0vV.jpg"
+    },
+    {
+      "number": 42,
+      "title": "Why Rich People [Surprising Behavior]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAESrbYAAp0vV.jpg"
+    },
+    {
+      "number": 43,
+      "title": "The #1 [Topic] Mistake [Most People] Make",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAESrbYAAp0vV.jpg"
+    },
+    {
+      "number": 44,
+      "title": "I Quit My [Job] [To Do Thing]. Here's What Happened",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAESrbYAAp0vV.jpg"
+    },
+    {
+      "number": 45,
+      "title": "How To ACTUALLY [Achieve Goal]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEh8asAAVxKv.jpg"
+    },
+    {
+      "number": 46,
+      "title": "1 vs [Huge Amount] [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEh8asAAVxKv.jpg"
+    },
+    {
+      "number": 47,
+      "title": "I Am (Politely) Begging You To [Action] Before It's Too Late",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEh8asAAVxKv.jpg"
+    },
+    {
+      "number": 48,
+      "title": "[Bold Personal Statement]. Here's Why.",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEh8asAAVxKv.jpg"
+    },
+    {
+      "number": 49,
+      "title": "If You [Love Thing / Needed This Today], Here's Why",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEwfacAAV5WI.jpg"
+    },
+    {
+      "number": 50,
+      "title": "I Tested Every [Category]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEwfacAAV5WI.jpg"
+    },
+    {
+      "number": 51,
+      "title": "This Is Why You [Still] [Can't / Don't] [Skill]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEwfacAAV5WI.jpg"
+    },
+    {
+      "number": 52,
+      "title": "If I [Started / Wanted To] [Goal] In [Year], I'd Do This",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAEwfacAAV5WI.jpg"
+    },
+    {
+      "number": 53,
+      "title": "Inside [Place's Most] [Superlative] [Place/ Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAE-faYAAhybW.jpg"
+    },
+    {
+      "number": 54,
+      "title": "The World's Most [Forbidden / Dangerous] Places",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAE-faYAAhybW.jpg"
+    },
+    {
+      "number": 55,
+      "title": "Watch This If You [Feel Stuck / Are In A Slump]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAE-faYAAhybW.jpg"
+    },
+    {
+      "number": 56,
+      "title": "The [Boring] Secret [Behind / That] [Desired Result]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAE-faYAAhybW.jpg"
+    },
+    {
+      "number": 57,
+      "title": "How [Company / Person] Changed [Thing] - The Untold Story",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFQaacAAUY80.jpg"
+    },
+    {
+      "number": 58,
+      "title": "The Untold Story Of [Subject]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFQaacAAUY80.jpg"
+    },
+    {
+      "number": 59,
+      "title": "I Ate [Nothing But / Only] [Food Or Restaurant] For [Time Period]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFQaacAAUY80.jpg"
+    },
+    {
+      "number": 60,
+      "title": "Why You Should Never [Action]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFQaacAAUY80.jpg"
+    },
+    {
+      "number": 61,
+      "title": "The Ultimate Beginner's Guide To [Topic]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFgnaUAA7YQO.jpg"
+    },
+    {
+      "number": 62,
+      "title": "[Number] Of The Most [Adjective] Books [For Outcome]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFgnaUAA7YQO.jpg"
+    },
+    {
+      "number": 63,
+      "title": "Is [Thing] Still Worth It In [Year]?",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFgnaUAA7YQO.jpg"
+    },
+    {
+      "number": 64,
+      "title": "[99% / 0.1%] Of People [Know / Don't Know] These [Number] [Tricks]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFgnaUAA7YQO.jpg"
+    },
+    {
+      "number": 65,
+      "title": "I Analyzed [Big Number] [Things]. Here's What I Found",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFwKbIAAaqz2.jpg"
+    },
+    {
+      "number": 66,
+      "title": "[Place] Is Hiding Something Nobody Talks About",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFwKbIAAaqz2.jpg"
+    },
+    {
+      "number": 67,
+      "title": "They're Lying To You About [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFwKbIAAaqz2.jpg"
+    },
+    {
+      "number": 68,
+      "title": "The REAL Reason [Something Happens]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAFwKbIAAaqz2.jpg"
+    },
+    {
+      "number": 69,
+      "title": "What They Don't Tell You About [Experience]",
+      "board_path": null
+    },
+    {
+      "number": 70,
+      "title": "The End Of [Thing]",
+      "board_path": null
+    },
+    {
+      "number": 71,
+      "title": "I [Bought / Visited] The World's Cheapest [Thing]",
+      "board_path": null
+    },
+    {
+      "number": 72,
+      "title": "[Option A] vs [Option B]: Which Is Better [In Year]?",
+      "board_path": null
+    },
+    {
+      "number": 73,
+      "title": "Why Everyone [Is Suddenly / Quietly] [Doing Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGQkacAA77en.jpg"
+    },
+    {
+      "number": 74,
+      "title": "The Hidden Cost Of [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGQkacAA77en.jpg"
+    },
+    {
+      "number": 75,
+      "title": "This Will Change How You See [Subject] [Forever]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGQkacAA77en.jpg"
+    },
+    {
+      "number": 76,
+      "title": "[Topic]: Everything You Need To Know",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGQkacAA77en.jpg"
+    },
+    {
+      "number": 77,
+      "title": "Why I Stopped [Doing Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGeYbgAEolHU.jpg"
+    },
+    {
+      "number": 78,
+      "title": "The 7 Levels Of [Category]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGeYbgAEolHU.jpg"
+    },
+    {
+      "number": 79,
+      "title": "How [Everyday Thing] Actually Works",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGeYbgAEolHU.jpg"
+    },
+    {
+      "number": 80,
+      "title": "[Product] - [Time] Later: An Honest Review",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGeYbgAEolHU.jpg"
+    },
+    {
+      "number": 81,
+      "title": "I Paid $[Amount] For [Thing]. Here's What Happened",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGsja4AA1MeO.jpg"
+    },
+    {
+      "number": 82,
+      "title": "The Easiest Way To [Achieve Goal]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGsja4AA1MeO.jpg"
+    },
+    {
+      "number": 83,
+      "title": "I Hired [Expert / Pro] To [Unexpected Task]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGsja4AA1MeO.jpg"
+    },
+    {
+      "number": 84,
+      "title": "Exposing [Every Secret In / The Truth About] [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAGsja4AA1MeO.jpg"
+    },
+    {
+      "number": 85,
+      "title": "[Product]: Hidden Features [You're Not Using]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAG8na4AAdUiL.jpg"
+    },
+    {
+      "number": 86,
+      "title": "The Most Underrated [Thing] In [Domain]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAG8na4AAdUiL.jpg"
+    },
+    {
+      "number": 87,
+      "title": "[Topic] That Make(s) No Sense",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAG8na4AAdUiL.jpg"
+    },
+    {
+      "number": 88,
+      "title": "It Took Me [Years] To Learn What I'll Teach You In [Minutes]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAG8na4AAdUiL.jpg"
+    },
+    {
+      "number": 89,
+      "title": "You're Wasting [X%] Of Your [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHOEboAA4fIS.jpg"
+    },
+    {
+      "number": 90,
+      "title": "I Tested Viral [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHOEboAA4fIS.jpg"
+    },
+    {
+      "number": 91,
+      "title": "You Need To Stop [Doing Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHOEboAA4fIS.jpg"
+    },
+    {
+      "number": 92,
+      "title": "The Biggest [Lie / Scam] In [Domain] History",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHOEboAA4fIS.jpg"
+    },
+    {
+      "number": 93,
+      "title": "The ENTIRE History Of [Place] In [X] Minutes",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHcxaAAE8p3l.jpg"
+    },
+    {
+      "number": 94,
+      "title": "What Nobody Tells You About [Experience]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHcxaAAE8p3l.jpg"
+    },
+    {
+      "number": 95,
+      "title": "Who Is The Best [Role] In [Group]?",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHcxaAAE8p3l.jpg"
+    },
+    {
+      "number": 96,
+      "title": "The Complete Guide To [Topic]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHcxaAAE8p3l.jpg"
+    },
+    {
+      "number": 97,
+      "title": "Everything Wrong With [Thing]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHsTbMAE3RZ8.jpg"
+    },
+    {
+      "number": 98,
+      "title": "Everything You Missed In [Movie / Show]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHsTbMAE3RZ8.jpg"
+    },
+    {
+      "number": 99,
+      "title": "THIS Is How You [Do Something Right / Waste Talent]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHsTbMAE3RZ8.jpg"
+    },
+    {
+      "number": 100,
+      "title": "You're Not [Lazy / Behind]. You're [Real Reason]",
+      "board_path": "references/library/numbered-title-boards/2026-11-29/HXQAHsTbMAE3RZ8.jpg"
+    }
+  ]
+}
