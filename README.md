@@ -6,7 +6,9 @@ Includes **100 written title formats, 30 channel thumbnails and 47 example board
 
 ## Install
 
-Download this repository as a ZIP or clone it:
+Download the [ready-to-install skill ZIP](https://github.com/joelkleber/youtube-title-thumbnail-skill/releases/latest/download/youtube-title-thumbnail-skill.zip) and extract it. It contains a correctly named `youtube-title-thumbnail` folder.
+
+Or clone the repository:
 
 ```bash
 git clone https://github.com/joelkleber/youtube-title-thumbnail-skill.git youtube-title-thumbnail
@@ -45,7 +47,7 @@ Python 3.9+; no third-party packages required:
 python scripts/build_reference_library.py --output output/youtube-reference-library.html --no-legacy
 ```
 
-Open the resulting HTML in a browser. It embeds all 77 images and the complete title document, with links between formulas and numbered boards. Browser Find searches its text.
+Open the resulting HTML in a browser. It embeds all 77 images and the complete title document, with links between formulas and numbered boards. Browser Find searches its text. A [prebuilt offline reference library](https://github.com/joelkleber/youtube-title-thumbnail-skill/releases/latest/download/youtube-reference-library.html) is also available as a separate download.
 
 ```bash
 python scripts/reference_catalog.py --format 19
