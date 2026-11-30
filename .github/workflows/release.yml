@@ -1,0 +1,46 @@
+# Push a tag like v2.1.0 and every skill in skills/ is packaged into the release:
+#   <skill>.zip               one installable skill (contains a <skill>/ folder)
+#   ai-marketing-skills.zip   every skill at once
+# plus any extra downloads a skill's optional release-assets.sh writes.
+# Each release carries every skill, so README links to
+# releases/latest/download/<skill>.zip always work.
+name: Release skills
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Package skills
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          for dir in skills/*/; do
+            skill=$(basename "$dir")
+            test -f "$dir/SKILL.md" || { echo "::error::$dir has no SKILL.md"; exit 1; }
+            git archive --format=zip --prefix="$skill/" -o "dist/$skill.zip" "HEAD:skills/$skill"
+            if [ -f "$dir/release-assets.sh" ]; then
+              (cd "$dir" && bash release-assets.sh "$GITHUB_WORKSPACE/dist")
+            fi
+          done
+          git archive --format=zip --prefix="ai-marketing-skills/" -o dist/ai-marketing-skills.zip HEAD:skills
+          # Keeps download links shared before the repo was renamed working.
+          cp dist/youtube-title-thumbnail.zip dist/youtube-title-thumbnail-skill.zip
+          ls -la dist
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --title "AI Marketing Skills $GITHUB_REF_NAME" --generate-notes
